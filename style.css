@@ -1,0 +1,187 @@
+ :root{
+    --navy:#12263A;
+    --teal:#1E5F5A;
+    --teal-dark:#154744;
+    --muted:#8A94A6;
+    --bg-soft:#F4F6F7;
+  }
+  body{
+    font-family:'Segoe UI', system-ui, -apple-system, sans-serif;
+    color:var(--navy);
+  }
+  h1,h2,h3,.brand-heading{
+    font-weight:700;
+    color:var(--navy);
+  }
+  .btn-teal{
+    background-color:var(--teal);
+    border-color:var(--teal);
+    color:#fff;
+    border-radius:30px;
+    padding:.6rem 1.6rem;
+    font-weight:500;
+  }
+  .btn-teal:hover{
+    background-color:var(--teal-dark);
+    border-color:var(--teal-dark);
+    color:#fff;
+  }
+  .btn-outline-round{
+    border-radius:30px;
+    padding:.6rem 1.6rem;
+    font-weight:500;
+    background:#eef1f3;
+    border:none;
+    color:var(--navy);
+  }
+  .btn-outline-round:hover{
+    background:#e2e6e9;
+    color:var(--navy);
+  }
+  .section-pad{
+    padding:70px 0;
+  }
+
+  /* ---------- Section 1: Property Slider ---------- */
+  .property-card{
+    border:1px solid #eef0f2;
+    border-radius:6px;
+    overflow:hidden;
+    background:#fff;
+    height:100%;
+  }
+  .property-card img{
+    width:100%;
+    height:260px;
+    object-fit:cover;
+  }
+  .property-card .card-body{
+    padding:1.4rem;
+  }
+  .price-tag{
+    color:var(--teal);
+    font-weight:700;
+    font-size:1.2rem;
+    border-bottom:2px solid var(--teal);
+    display:inline-block;
+    padding-bottom:4px;
+  }
+  .property-meta i{
+    color:var(--muted);
+    margin-right:5px;
+  }
+  #propertyCarousel .carousel-control-prev,
+  #propertyCarousel .carousel-control-next{
+    position:static;
+    width:auto;
+    opacity:1;
+  }
+  .carousel-nav-btn{
+    background:var(--bg-soft);
+    border:none;
+    border-radius:30px;
+    padding:.5rem 1.4rem;
+    color:var(--navy);
+    font-weight:500;
+  }
+  .carousel-nav-btn:hover{ background:#e2e6e9; }
+  #propertyCarousel .carousel-indicators{
+    position:static;
+    margin:0;
+  }
+  #propertyCarousel .carousel-indicators [data-bs-target]{
+    background-color:#d7dbe0;
+    width:8px;height:8px;border-radius:50%;
+  }
+  #propertyCarousel .carousel-indicators .active{
+    background-color:var(--navy);
+  }
+
+  /* ---------- Section 2: Feature Cards ---------- */
+  .feature-section{
+    background:var(--bg-soft);
+  }
+  .feature-card{
+    background:#fff;
+    border:1px solid #eef0f2;
+    border-radius:6px;
+    text-align:center;
+    padding:2.2rem 1.5rem;
+    height:100%;
+  }
+  .feature-icon{
+    width:64px;
+    height:64px;
+    margin:0 auto 1.2rem;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    font-size:1.8rem;
+    color:var(--navy);
+    position:relative;
+  }
+  .feature-icon .badge-new{
+    position:absolute;
+    top:-2px;
+    right:-6px;
+    background:var(--teal);
+    color:#fff;
+    font-size:.5rem;
+    font-weight:700;
+    padding:2px 5px;
+    border-radius:4px;
+    letter-spacing:.5px;
+  }
+  .feature-card p{
+    color:var(--muted);
+    font-size:.92rem;
+  }
+  .learn-more{
+    color:var(--teal);
+    font-weight:600;
+    text-decoration:none;
+    border-bottom:2px solid var(--teal);
+    padding-bottom:3px;
+  }
+  .learn-more:hover{ color:var(--teal-dark); border-color:var(--teal-dark); }
+
+  /* ---------- Section 3: Testimonials ---------- */
+  .testimonial-avatar{
+    width:70px;
+    height:70px;
+    border-radius:50%;
+    object-fit:cover;
+    margin-bottom:1rem;
+  }
+  .testimonial-stars{
+    display:flex;
+    gap:2px;
+  }
+  .testimonial-stars i{
+    color:#f5b301;
+    font-size:.9rem;
+  }
+  .testimonial-name{
+    font-weight:700;
+    margin-top:.4rem;
+  }
+  .testimonial-text{
+    color:#5a6472;
+    font-size:.95rem;
+    margin:.8rem 0;
+  }
+  .testimonial-role{
+    color:var(--muted);
+    font-size:.85rem;
+  }
+  #testimonialCarousel .carousel-indicators{
+    position:static;
+    margin-top:2rem;
+  }
+  #testimonialCarousel .carousel-indicators [data-bs-target]{
+    background-color:#d7dbe0;
+    width:8px;height:8px;border-radius:50%;
+  }
+  #testimonialCarousel .carousel-indicators .active{
+    background-color:var(--navy);
+  }
